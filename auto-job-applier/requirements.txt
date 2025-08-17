@@ -1,0 +1,6 @@
+selenium
+pyresparser
+pdfminer.six
+beautifulsoup4
+sentence-transformers
+requests
